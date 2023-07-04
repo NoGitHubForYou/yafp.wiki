@@ -7,3 +7,5 @@ Will not block
 `# 'a.co' - 'amazon.com'`
 
 `# 't-mo.co' - 't-mobile.com'`
+
+`# 'wmt.co' - 'walmart.com'`
