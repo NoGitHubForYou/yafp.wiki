@@ -1,0 +1,1 @@
+domains spamming google search results. usually redirects to some junk
