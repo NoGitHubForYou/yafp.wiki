@@ -2,4 +2,4 @@
 
 view videos...
 
-`pubads.g.doubleclick.net`
+`c.amazon-adsystem.com`
