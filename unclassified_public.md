@@ -4,4 +4,6 @@ These are hits on the hosts files...
 
 `https://winhelp2002.mvps.org/hosts.txt`
 
+`https://someonewhocares.org/hosts/hosts`
+
 Currently they're unclassified and have not been placed in any category...
