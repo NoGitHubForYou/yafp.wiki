@@ -1,3 +1,0 @@
-Required for login to spectrum id ...
-
-`pov.spectrum.net`
